@@ -1,0 +1,54 @@
+
+--- PROGRAM STATE 1---
+Execution Stack: [(y = ConstantExpression[value=5]; print(VariableExpression[variableName=y]))]
+Symbol Table: {}
+Heap: {}
+Output: []
+FileTable: []
+----------------------
+
+
+--- PROGRAM STATE 1---
+Execution Stack: [print(VariableExpression[variableName=y]), y = ConstantExpression[value=5]]
+Symbol Table: {}
+Heap: {}
+Output: []
+FileTable: []
+----------------------
+
+
+--- PROGRAM STATE 1---
+Execution Stack: [print(VariableExpression[variableName=y]), y = ConstantExpression[value=5]]
+Symbol Table: {}
+Heap: {}
+Output: []
+FileTable: []
+----------------------
+
+
+--- PROGRAM STATE 1---
+Execution Stack: [print(VariableExpression[variableName=y])]
+Symbol Table: {}
+Heap: {}
+Output: []
+FileTable: []
+----------------------
+
+
+--- PROGRAM STATE 1---
+Execution Stack: [print(VariableExpression[variableName=y])]
+Symbol Table: {}
+Heap: {}
+Output: []
+FileTable: []
+----------------------
+
+
+--- PROGRAM STATE 1---
+Execution Stack: []
+Symbol Table: {}
+Heap: {}
+Output: []
+FileTable: []
+----------------------
+
